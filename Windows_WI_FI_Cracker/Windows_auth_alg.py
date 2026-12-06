@@ -17,8 +17,8 @@ def windows_authenticate(ssid, password):
     t3 = time.time()
     os.remove(profile_path)
 
-    max_wait = 2
-    interval = 1
+    max_wait = 1.0
+    interval = 0.1
     elapsed = 0
     while elapsed < max_wait:
         status = subprocess.run(["netsh", "wlan", "show", "interfaces"],
